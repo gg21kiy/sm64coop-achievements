@@ -1,7 +1,7 @@
 -- English (en) Localization for Achievements Mod
-LANG_DATA = LANG_DATA or {}
+SM64_ACH_LANG = SM64_ACH_LANG or {}
 
-LANG_DATA["en"] = {
+SM64_ACH_LANG["en"] = {
     name = "English",
     ui = {
         menu_unavailable = "The achievements menu is not available right now",
@@ -11,13 +11,24 @@ LANG_DATA["en"] = {
         locked_title = "???",
         locked_desc = "Locked",
         page = "Page %d/%d",
-        controls = "L/R, D-Pad or stick = page, A = filter, B/Start = close",
+        controls = "L/R or stick = page, A = unlocked, X/Y = category, B/Start = close",
         show_all = "Show all",
         unlocked_only = "Unlocked only",
-        reset_msg = "Achievements for the current save file have been reset",
-        cmd_help = "/achievements - opens or closes the menu\n/achievements reset - resets the current save file\n/achievements lang [en|es|ca|gl|eu|pt|fr|de] - changes language",
+        cat_all = "Cat: All",
+        cat_stars = "Cat: Stars",
+        cat_caps = "Cat: Caps",
+        cat_ranks = "Cat: Ranks",
+        cat_bosses = "Cat: Bosses",
+        cat_deaths = "Cat: Deaths",
+        cat_extras = "Cat: Extras",
+        cat_custom = "Cat: Addons",
+        reset_confirm = "\\#ffaa00\\[Achievements]\\#ffffff Type \\#00ffff/achievements reset confirm\\#ffffff within 15s to wipe this save's progress.",
+        reset_msg = "\\#ffff00\\[Achievements]\\#ffffff Achievements for the current save file have been reset.",
+        cmd_help = "/achievements - opens or closes the menu\n/achievements reset - resets the current save file (requires confirmation)\n/achievements lang [auto|en|es|ca|gl|eu|pt|fr|de] - changes language",
         chat_notify = "\\#ffff00\\[Achievements]\\#ffffff Type \\#00ffff/achievements\\#ffffff in chat to open the menu.",
-        lang_changed = "\\#ffff00\\[Achievements]\\#ffffff Language set to: English",
+        lang_changed = "\\#ffff00\\[Achievements]\\#ffffff Language set to: %s",
+        lang_auto = "Auto (%s)",
+        chat_unlocked = "\\#ffff00\\[Achievements]\\#ffffff %s unlocked: \\#ffd700\\%s",
     },
     achievements = {
         __preview = { title = "Achievement preview", desc = "Popup position test" },
@@ -41,12 +52,12 @@ LANG_DATA["en"] = {
         getFloor1Stars   = { title = "First Floor Champion",  desc = "Collect all main stars from the first floor" },
         getFloor2Stars   = { title = "Second Floor Champion", desc = "Collect all main stars from the second floor" },
         getFloor3Stars   = { title = "Third Floor Champion",  desc = "Collect all main stars from the third floor" },
-        getCastleStars   = { title = "Castle Secrets",        desc = "Find all of the castle's secret stars" },
+        getCastleStars   = { title = "Castle Secrets",        desc = "Find all 15 castle secret stars" },
         -- Bosses
         beatMrI          = { title = "Eye To Eye",       desc = "Defeat Mr. I" },
         beatWiggler      = { title = "Bug Squashed",     desc = "Defeat Wiggler" },
         beatKingBobOmb   = { title = "Bombs Away",       desc = "Defeat King Bob-omb" },
-        beatBigBullies   = { title = "Bully Buster",     desc = "Defeat the Big Bully in LLL" },
+        beatBigBullies   = { title = "Bully Buster",     desc = "Defeat both Big Bullies in LLL" },
         beatEyerok       = { title = "Hands Down",       desc = "Defeat Eyerok" },
         beatKingWhomp    = { title = "Whomp Down",       desc = "Defeat King Whomp" },
         beatAllBoos      = { title = "Ghost Hunter",     desc = "Defeat every Big Boo in BBH" },

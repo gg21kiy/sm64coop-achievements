@@ -114,6 +114,9 @@ to .tex if your build system requires compiled textures).
 - deaths_bowser.png
   Name the file this way for dying during a Bowser battle arena fight.
 
+- deaths_fire.png (optional; falls back to extras_carpet_burn.png if absent)
+  Name the file this way for losing a life to fire or lava.
+
 --------------------------------------------------------------------------------
 6. EXTRAS & MILESTONES
 --------------------------------------------------------------------------------

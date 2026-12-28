@@ -1,7 +1,7 @@
 -- Basque / Euskara (eu) Localization for Achievements Mod
-LANG_DATA = LANG_DATA or {}
+SM64_ACH_LANG = SM64_ACH_LANG or {}
 
-LANG_DATA["eu"] = {
+SM64_ACH_LANG["eu"] = {
     name = "Euskara",
     ui = {
         menu_unavailable = "Lorpenen menua ez dago erabilgarri une honetan",
@@ -11,13 +11,24 @@ LANG_DATA["eu"] = {
         locked_title = "???",
         locked_desc = "Blokeatuta",
         page = "Orria %d/%d",
-        controls = "L/R, Gurutzea edo stick = orria, A = iragazi, B/Start = itxi",
+        controls = "L/R edo stick = orria, A = iragazi, X/Y = kategoria, B/Start = itxi",
         show_all = "Denak erakutsi",
         unlocked_only = "Desblokeatuak soilik",
-        reset_msg = "Uneko partidako lorpenak berrabiarazi dira",
-        cmd_help = "/achievements - menua ireki edo itxi\n/achievements reset - uneko partida berrabiarazi\n/achievements lang [en|es|ca|gl|eu|pt|fr|de] - hizkuntza aldatu",
+        cat_all = "Kat: Denak",
+        cat_stars = "Kat: Izarrak",
+        cat_caps = "Kat: Txanoak",
+        cat_ranks = "Kat: Mailak",
+        cat_bosses = "Kat: Nagusiak",
+        cat_deaths = "Kat: Heriotzak",
+        cat_extras = "Kat: Estrak",
+        cat_custom = "Kat: Addonak",
+        reset_confirm = "\\#ffaa00\\[Lorpenak]\\#ffffff Idatzi \\#00ffff/achievements reset confirm\\#ffffff 15s barru partida hau garbitzeko.",
+        reset_msg = "\\#ffff00\\[Lorpenak]\\#ffffff Uneko partidako lorpenak berrabiarazi dira.",
+        cmd_help = "/achievements - menua ireki edo itxi\n/achievements reset - uneko partida berrabiarazi (berrespena behar du)\n/achievements lang [auto|en|es|ca|gl|eu|pt|fr|de] - hizkuntza aldatu",
         chat_notify = "\\#ffff00\\[Lorpenak]\\#ffffff Idatzi \\#00ffff/achievements\\#ffffff txatean menua irekitzeko.",
-        lang_changed = "\\#ffff00\\[Lorpenak]\\#ffffff Hizkuntza aldatuta: Euskara",
+        lang_changed = "\\#ffff00\\[Lorpenak]\\#ffffff Hizkuntza aldatuta: %s",
+        lang_auto = "Auto (%s)",
+        chat_unlocked = "\\#ffff00\\[Lorpenak]\\#ffffff %s erabiltzaileak desblokeatu du: \\#ffd700\\%s",
     },
     achievements = {
         __preview = { title = "Lorpenaren aurrebista", desc = "Pantailako posizio proba" },
@@ -34,19 +45,19 @@ LANG_DATA["eu"] = {
         unlockMetalCap  = { title = "Botere Solidoa",       desc = "Desblokeatu Metalezko Txanoa" },
         unlockVanishCap = { title = "Orain Ikusten Nauzu",  desc = "Desblokeatu Txano Ikusezina" },
         -- Ranks
-        get6MainStars    = { title = "Sei Izarren Erronka",       desc = "Lortu maila bateko 6 izar nagusiak" },
-        get100CoinStar   = { title = "Txanpon Biltzailea",        desc = "Lortu 100 txanponeko izar bat" },
-        getAllCoins      = { title = "Txanponen Maisua",          desc = "Lortu maila bateko txanpon guztiak" },
-        getBasementStars = { title = "Sotoko Esploratzailea",     desc = "Lortu sotoko izar nagusi guztiak" },
+        get6MainStars    = { title = "Sei Izarren Erronka",            desc = "Lortu maila bateko 6 izar nagusiak" },
+        get100CoinStar   = { title = "Txanpon Biltzailea",             desc = "Lortu 100 txanponeko izar bat" },
+        getAllCoins      = { title = "Txanponen Maisua",               desc = "Lortu maila bateko txanpon guztiak" },
+        getBasementStars = { title = "Sotoko Esploratzailea",          desc = "Lortu sotoko izar nagusi guztiak" },
         getFloor1Stars   = { title = "Lehenengo Solairuko Txapelduna", desc = "Lortu lehenengo solairuko izar nagusi guztiak" },
         getFloor2Stars   = { title = "Bigarren Solairuko Txapelduna",  desc = "Lortu bigarren solairuko izar nagusi guztiak" },
         getFloor3Stars   = { title = "Hirugarren Solairuko Txapelduna",desc = "Lortu hirugarren solairuko izar nagusi guztiak" },
-        getCastleStars   = { title = "Gazteluko Sekretuak",       desc = "Aurkitu gazteluko izar sekretu guztiak" },
+        getCastleStars   = { title = "Gazteluko Sekretuak",            desc = "Aurkitu gazteluko 15 izar sekretuak" },
         -- Bosses
         beatMrI          = { title = "Begiz Begi",          desc = "Garaitu Mr. I" },
         beatWiggler      = { title = "Zomorroa Zanpatuta",  desc = "Garaitu Wiggler" },
         beatKingBobOmb   = { title = "Bonbak Kanpora!",     desc = "Garaitu Bob-omb Erregea" },
-        beatBigBullies   = { title = "Bully Ehiztaria",     desc = "Garaitu Big Bully LLL mailan" },
+        beatBigBullies   = { title = "Bully Ehiztaria",     desc = "Garaitu bi Big Bullyak LLL mailan" },
         beatEyerok       = { title = "Eskuak Behera",       desc = "Garaitu Eyerok" },
         beatKingWhomp    = { title = "Kolpea Erregeari",    desc = "Garaitu Whomp Erregea" },
         beatAllBoos      = { title = "Mamu Ehiztaria",      desc = "Garaitu Big Boo guztiak BBH mailan" },
@@ -64,14 +75,14 @@ LANG_DATA["eu"] = {
         deathByDrowning = { title = "Arnasarik Gabe",       desc = "Galdu bizitza bat itota" },
         deathByFire     = { title = "Beroegia!",            desc = "Galdu bizitza bat suarekin edo labarekin" },
         -- Extras
-        slide100Times     = { title = "Txirrista Aditua",   desc = "Irristatu 100 aldiz" },
-        jump1000Times     = { title = "Jauzi Makina",       desc = "Egin 1.000 jauzi" },
-        talk25Times       = { title = "Iturgin Berritsua",  desc = "Hitz egin NPCekin 25 aldiz" },
-        beatEveryRace     = { title = "Lasterketa Txapelduna", desc = "Irabazi jokoaren lasterketa guztiak" },
-        talkWithYoshi     = { title = "Kaixo, Yoshi!",      desc = "Hitz egin Yoshirekin" },
-        releaseChainChomp = { title = "Azkenean Aske",      desc = "Askatu Chain Chomp" },
-        swimmer           = { title = "Metalik Gabeko Urpekaritza", desc = "Lortu Mario Metalikoaren izarra Metalezko Txanoa erabili gabe" },
-        cheater           = { title = "Tranpatan Harrapatuta", desc = "Aktibatu truko bat" },
-        watchEndCredits   = { title = "Amaierako Kredituak",desc = "Iritsi jokoaren amaierara" },
+        slide100Times     = { title = "Txirrista Aditua",            desc = "Irristatu 100 aldiz" },
+        jump1000Times     = { title = "Jauzi Makina",                desc = "Egin 1.000 jauzi" },
+        talk25Times       = { title = "Iturgin Berritsua",           desc = "Hitz egin NPCekin 25 aldiz" },
+        beatEveryRace     = { title = "Lasterketa Txapelduna",       desc = "Irabazi jokoaren lasterketa guztiak" },
+        talkWithYoshi     = { title = "Kaixo, Yoshi!",               desc = "Hitz egin Yoshirekin" },
+        releaseChainChomp = { title = "Azkenean Aske",               desc = "Askatu Chain Chomp" },
+        swimmer           = { title = "Metalik Gabeko Urpekaritza",  desc = "Lortu Mario Metalikoaren izarra Metalezko Txanoa erabili gabe" },
+        cheater           = { title = "Tranpatan Harrapatuta",       desc = "Aktibatu truko bat" },
+        watchEndCredits   = { title = "Amaierako Kredituak",         desc = "Iritsi jokoaren amaierara" },
     }
 }
